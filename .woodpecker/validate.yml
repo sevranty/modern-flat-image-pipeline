@@ -25,7 +25,7 @@ steps:
   - name: project-validation
     image: python:3.12-alpine
     commands:
-      - pip install --no-cache-dir PyYAML
+      - pip install --no-cache-dir -r requirements-validation.txt
       - python3 scripts/validate_repository.py .
 
 concurrency: 1
